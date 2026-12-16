@@ -232,7 +232,10 @@
         appearance: none;
         background-color: #fff;
         border: 1px solid var(--brand);
-        color: var(--brand);
+        /* Anchors without href inherited the body color, because Bootstrap's
+           a:not([href]) rule beat this class. Keep that same label color now
+           that these are buttons. */
+        color: inherit;
         padding: 16px 24px;
         border-radius: 4px;
         font-family: inherit;
@@ -248,7 +251,7 @@
       }
       .portfolio-button:hover {
         background: var(--brand);
-        color: #fff;
+        color: inherit;
       }
       .portfolio-button:focus-visible {
         outline: 2px solid var(--brand);
