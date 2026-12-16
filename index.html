@@ -138,10 +138,16 @@
 
     <style type="text/css">
       html {
-        --brand: #ff783c;
+        /* #ff783c on white is about 2.6:1. --brand is that orange darkened
+           along the original RGB ratio to 3.3:1, for the large heading,
+           the borders, and the icon buttons. --brand-ink is 4.6:1 for the
+           header links, which are small text when hovered. */
+        --brand: #e26a35;
+        --brand-ink: #bb582c;
         --text-1: #333;
         --text-2: #656565;
-        --text-3: #777777;
+        /* #777 on white is about 4.48:1. #757575 is 4.6:1. */
+        --text-3: #757575;
         font-size: 16px;
       }
       body {
@@ -169,7 +175,7 @@
         letter-spacing: 0.1em;
       }
       header a:hover {
-        color: var(--brand);
+        color: var(--brand-ink);
         font-weight: 400;
         text-decoration: none;
       }
