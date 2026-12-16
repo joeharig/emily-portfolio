@@ -1,6 +1,7 @@
-<!-- <!DOCTYPE html> -->
-<html>
+<!DOCTYPE html>
+<html lang="en">
   <head>
+    <meta charset="utf-8" />
     <link
       rel="apple-touch-icon"
       sizes="180x180"
@@ -19,24 +20,43 @@
       href="images/favicon-16x16.png"
     />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" href="/images/favicon.ico" sizes="any" />
     <link rel="mask-icon" href="images/safari-pinned-tab.svg" color="#5bbad5" />
     <meta name="msapplication-TileColor" content="#da532c" />
     <meta name="theme-color" content="#ffffff" />
 
-    <!-- Required meta tags -->
-    <meta charset="utf-8" />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1, shrink-to-fit=no"
     />
+    <title>Emily Andresen Personal Website</title>
+    <meta
+      name="description"
+      content="Emily Andresen is a landscape designer and graphic designer. View her landscape architecture and graphic design portfolios."
+    />
+    <link rel="canonical" href="https://emilyandresen.com/" />
+    <meta property="og:title" content="Emily Andresen" />
+    <meta
+      property="og:description"
+      content="Emily Andresen is a landscape designer and graphic designer. View her landscape architecture and graphic design portfolios."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://emilyandresen.com/" />
+    <meta property="og:image" content="https://emilyandresen.com/images/og-cover.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1400" />
+    <meta property="og:image:height" content="700" />
+    <meta
+      property="og:image:alt"
+      content="Cover of Emily Andresen's landscape design portfolio"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
 
-    <!-- AJAX -->
+    <!-- jQuery 1.8.3: the flipbook calls it directly. -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.9.2/jquery-ui.min.js"></script>
 
     <!-- css -->
     <link rel="stylesheet" type="text/css" href="css/flipbook.style.css" />
-    <link rel="stylesheet" type="text/css" href="css/font-awesome.css" />
 
     <!-- Bootstrap Css -->
     <link
@@ -208,22 +228,31 @@
         color: var(--text-3);
       }
       .portfolio-button {
+        display: inline-block;
+        appearance: none;
         background-color: #fff;
         border: 1px solid var(--brand);
         color: var(--brand);
         padding: 16px 24px;
         border-radius: 4px;
+        font-family: inherit;
         font-size: 16px;
         font-weight: 400;
+        line-height: inherit;
         /* text-transform: uppercase; */
         letter-spacing: 0.1em;
         transition: 0.2s;
         cursor: pointer;
+        text-align: center;
         text-decoration: none;
       }
       .portfolio-button:hover {
         background: var(--brand);
         color: #fff;
+      }
+      .portfolio-button:focus-visible {
+        outline: 2px solid var(--brand);
+        outline-offset: 3px;
       }
       .portfolios {
         display: flex;
@@ -291,7 +320,6 @@
       }
     </style>
 
-    <title>Emily Andresen Personal Website</title>
   </head>
   <body>
     <header>
@@ -300,7 +328,7 @@
       <a href="https://www.linkedin.com/in/emilylandresen/" target="_blank"
         >LinkedIn</a
       >
-      <a href="mailto: emilyand.ders@gmail.com">Email</a>
+      <a href="mailto:emilyand.ders@gmail.com">Email</a>
     </header>
 
     <img src="images/trees.svg" alt="abstract trees" class="trees-img" />
@@ -315,26 +343,23 @@
         expectations.
       </p>
       <div class="portfolios">
-        <a id="landscape-design-portfolio" class="portfolio-button"
-          >Landscape architecture portfolio</a
+        <button
+          type="button"
+          id="landscape-design-portfolio"
+          class="portfolio-button"
         >
-        <a id="graphic-design-portfolio" class="portfolio-button"
-          >Graphic design portfolio</a
+          Landscape architecture portfolio
+        </button>
+        <button
+          type="button"
+          id="graphic-design-portfolio"
+          class="portfolio-button"
         >
+          Graphic design portfolio
+        </button>
       </div>
     </main>
 
-    <!-- Bootstrap Js -->
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
-      integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
-      crossorigin="anonymous"
-    ></script>
-    <script
-      src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
-      integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
-      crossorigin="anonymous"
-    ></script>
   </body>
 </html>
 

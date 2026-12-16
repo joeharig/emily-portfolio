@@ -16,7 +16,19 @@ const THUMB_LONG_EDGE = 300;
 const PAGE_QUALITY = 82;
 const THUMB_QUALITY = 75;
 
-const STATIC = ["index.html", "site.webmanifest", "css", "js", "images", "pdf"];
+// mp3/turnPage.mp3 is the page-turn sound (assets.flipMp3 in flipbook.min.js).
+// robots.txt and sitemap.xml are requested from the site root.
+const STATIC = [
+  "index.html",
+  "site.webmanifest",
+  "robots.txt",
+  "sitemap.xml",
+  "css",
+  "js",
+  "images",
+  "pdf",
+  "mp3",
+];
 
 class CanvasFactory {
   create(w, h) {
@@ -82,6 +94,8 @@ await fs.mkdir(out, { recursive: true });
 for (const item of STATIC) {
   await fs.cp(path.join(root, item), path.join(out, item), { recursive: true });
 }
+// Browsers request /favicon.ico even when the icons live under /images/.
+await fs.copyFile(path.join(root, "images", "favicon.ico"), path.join(out, "favicon.ico"));
 const manifest = {};
 for (const name of BOOKS) manifest[name] = await renderBook(name);
 await fs.writeFile(
